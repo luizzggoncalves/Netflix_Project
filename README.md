@@ -54,7 +54,6 @@ CSV HEADER;
 
 ## 📝 Queries
 
-### 🟢 Basic — SELECT, WHERE, ORDER BY, GROUP BY
 
 **#01 — How many movies and TV shows are there?**
 ```sql
@@ -111,7 +110,6 @@ WHERE title ILIKE '%love%';
 
 ---
 
-### 🟡 Intermediate — String functions, dates, subqueries
 
 **#06 — In which month of the year are most titles added?**
 ```sql
@@ -185,7 +183,7 @@ HAVING COUNT(DISTINCT type) = 2;
 
 ---
 
-### 🔴 Advanced — CTEs, Window Functions, Arrays
+
 
 **#11 — Country ranking by production over the years (top 3 per year)**
 ```sql
